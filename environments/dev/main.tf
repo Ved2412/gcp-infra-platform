@@ -1,6 +1,6 @@
 module "networking" {
   source     = "../../modules/networking"
-  project_id = "nexus-dev-platform-01" # Replace with your GCP Project ID
+  project_id = "nexus-platform-505300"
   vpc_name   = "nexus-dev-vpc"
 }
 

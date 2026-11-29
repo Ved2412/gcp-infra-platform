@@ -8,6 +8,6 @@ terraform {
 }
 
 provider "google" {
-  project = "nexus-dev-platform-01" # Replace with your GCP Project ID
+  project = "nexus-platform-505300"
   region  = "us-central1"
 }

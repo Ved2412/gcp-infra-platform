@@ -9,7 +9,7 @@ set -e
 # Configuration Variables
 # ==========================================
 # Replace these values with your actual GCP Project ID and desired region
-PROJECT_ID="nexus-dev-platform-01" # Replace with your GCP Project ID
+PROJECT_ID="nexus-platform-505300"
 REGION="us-central1"
 BUCKET_NAME="${PROJECT_ID}-tf-state"
 
