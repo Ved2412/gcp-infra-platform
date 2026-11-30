@@ -1,0 +1,15 @@
+# Terraform working directories and local state
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Crash logs and saved plans
+crash.log
+crash.*.log
+tfplan
+*.tfplan
+*.plan
+
+# Local inputs. Keep checked-in examples and .terraform.lock.hcl trackable.
+*.tfvars
+*.tfvars.json

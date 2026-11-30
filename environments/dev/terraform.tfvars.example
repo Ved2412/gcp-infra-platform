@@ -1,0 +1,4 @@
+project_id  = "example-gcp-project-id"
+region      = "us-central1"
+environment = "dev"
+vpc_name    = "nexus-dev-vpc"
