@@ -4,7 +4,7 @@ resource "google_compute_network" "vpc" {
   project                         = var.project_id
   auto_create_subnetworks         = false # We want to manually control subnets
   routing_mode                    = "REGIONAL"
-  delete_default_routes_on_create = true   # Security: Removes default internet gateway route
+  delete_default_routes_on_create = true # Security: Removes default internet gateway route
 }
 
 # 2. Create a Private Subnet in the VPC

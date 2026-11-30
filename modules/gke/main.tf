@@ -1,18 +1,18 @@
 # 1. Create the Private GKE Cluster
 resource "google_container_cluster" "primary" {
-  name             = "nexus-${var.env}-gke-cluster"
-  project          = var.project_id
-  location         = var.region
-  network          = var.network_id
-  subnetwork        = var.subnetwork_id
-  
+  name       = "nexus-${var.env}-gke-cluster"
+  project    = var.project_id
+  location   = var.region
+  network    = var.network_id
+  subnetwork = var.subnetwork_id
+
   # We set initial_node_count to 1, but manage nodes via node_pool below
   remove_default_node_pool = true
   initial_node_count       = 1
 
   # Security: Make it a Private Cluster (Nodes have no public IPs)
   private_cluster_config {
-    enable_private_nodes = true
+    enable_private_nodes    = true
     enable_private_endpoint = false # Master endpoint is public but restricted (for dev)
     master_ipv4_cidr_block  = "172.16.0.0/28"
   }
@@ -47,10 +47,10 @@ resource "google_container_node_pool" "primary_nodes" {
   node_config {
     machine_type = "e2-small" # Cost-effective for dev
     disk_size_gb = 30
-    
+
     # Use the least-privilege SA we created in the IAM module
     service_account = var.gke_service_account_email
-    
+
     # Required for Workload Identity
     oauth_scopes = [
       "https://www.googleapis.com/auth/cloud-platform"
