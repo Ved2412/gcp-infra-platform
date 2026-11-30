@@ -13,3 +13,8 @@ tfplan
 # Local inputs. Keep checked-in examples and .terraform.lock.hcl trackable.
 *.tfvars
 *.tfvars.json
+
+# Local backend settings. Keep backend.hcl.example trackable.
+backend.hcl
+*.backend.hcl
+*.tfbackend
